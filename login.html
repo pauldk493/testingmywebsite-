@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Login | RAE Cooperative</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+
+<header class="auth-header">
+    <a href="index.html" class="auth-brand">
+        <img src="images/rae-logo.jpg" alt="RAE Logo">
+        <div>
+            <h2>RAE Cooperative</h2>
+            <span>Connect. Create Value. Earn.</span>
+        </div>
+    </a>
+
+    <a href="index.html" class="back-home">← Back to Home</a>
+</header>
+
+<main class="auth-container">
+
+    <div class="auth-image">
+        <div class="auth-image-content">
+            <span>WELCOME TO RAE</span>
+            <h1>Your Cooperative Journey Starts Here.</h1>
+            <p>
+                Access your member account and stay connected
+                with Rural Agricultural Empire Cooperative.
+            </p>
+        </div>
+    </div>
+
+    <div class="auth-form-container">
+
+        <div class="auth-form-heading">
+            <span class="section-tag">MEMBER PORTAL</span>
+            <h2>Welcome Back!</h2>
+            <p>Login to access your cooperative account.</p>
+        </div>
+
+        <form id="loginForm">
+
+            <div class="form-group">
+                <label for="loginEmail">Email Address</label>
+                <input
+                    type="email"
+                    id="loginEmail"
+                    name="email"
+                    placeholder="Enter your registered email"
+                    autocomplete="email"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="loginPassword">Password</label>
+
+                <div class="password-field">
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        name="password"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required>
+
+                    <button type="button" id="togglePassword">
+                        Show
+                    </button>
+                </div>
+            </div>
+
+            <div class="auth-options">
+                <label class="remember-label">
+                    <input type="checkbox" id="rememberMe">
+                    Remember me
+                </label>
+
+                <a href="forgot-password.html">Forgot password?</a>
+            </div>
+
+            <button type="submit" class="auth-submit">
+                Login to Account
+            </button>
+
+            <p id="loginMessage" class="auth-message" aria-live="polite"></p>
+
+        </form>
+
+        <div class="auth-divider">
+            <span>New to RAE?</span>
+        </div>
+
+        <a href="register.html" class="create-account">
+            Create a Member Account
+        </a>
+
+        <p class="auth-help">
+            Need assistance?
+            <a href="contact.html">Contact RAE Support</a>
+        </p>
+
+    </div>
+
+</main>
+
+<footer class="auth-footer">
+    <p>
+        © <span id="year"></span> Rural Agricultural Empire Cooperative.
+        All Rights Reserved.
+    </p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+</body>
+</html>

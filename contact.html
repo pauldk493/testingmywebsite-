@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | RAE Cooperative</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+    <p>Rural Agricultural Empire (Ondo State) Cooperative Multipurpose Society Limited</p>
+    <p>Call: 07037219053 | 07044482250</p>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="brand">
+        <img src="images/rae-logo.jpg" alt="RAE Logo">
+        <div class="brand-text">
+            <h2>RAE Cooperative</h2>
+            <span>Connect. Create Value. Earn.</span>
+        </div>
+    </div>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <nav id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="agriculture.html">Agriculture</a>
+        <a href="savings.html">Savings</a>
+        <a href="loans.html">Loans</a>
+        <a href="executives.html">Executives</a>
+        <a href="news.html">News</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="membership.html" class="nav-button">Join RAE</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="contact-hero">
+    <div class="contact-hero-content">
+        <span>WE ARE HERE TO HELP</span>
+        <h1>Get in Touch With RAE</h1>
+        <p>
+            Have a question about membership, agriculture, savings or
+            cooperative services? Contact our team today.
+        </p>
+        <a href="#contact-form" class="btn primary">Send Us a Message</a>
+    </div>
+</section>
+
+<!-- CONTACT INFORMATION -->
+<section class="section">
+    <div class="section-title">
+        <span class="section-tag">CONTACT INFORMATION</span>
+        <h2>We Would Love to Hear From You</h2>
+        <p>Reach out through any of our official contact channels.</p>
+    </div>
+
+    <div class="contact-info-grid">
+
+        <div class="contact-info-card">
+            <div class="contact-icon">📍</div>
+            <h3>Our Office</h3>
+            <p>
+                No. 2, Adepoju Street, opposite NNPC Filling Station,
+                Igbara Oke, Ifedore LGA, Ondo State.
+            </p>
+        </div>
+
+        <div class="contact-info-card">
+            <div class="contact-icon">📞</div>
+            <h3>Phone Numbers</h3>
+            <p>07037219053</p>
+            <p>07044482250</p>
+            <a href="tel:07037219053">Call Us</a>
+        </div>
+
+        <div class="contact-info-card">
+            <div class="contact-icon">✉️</div>
+            <h3>Email Address</h3>
+            <p>raeondostate@gmail.com</p>
+            <a href="mailto:raeondostate@gmail.com">Send Email</a>
+        </div>
+
+        <div class="contact-info-card">
+            <div class="contact-icon">💬</div>
+            <h3>WhatsApp</h3>
+            <p>Chat with RAE for enquiries.</p>
+            <a href="https://wa.me/2347037219053" target="_blank" rel="noopener">
+                Chat on WhatsApp
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="section contact-form-section" id="contact-form">
+    <div class="contact-form-wrapper">
+
+        <div class="contact-form-info">
+            <span class="section-tag">SEND A MESSAGE</span>
+            <h2>How Can We Help You?</h2>
+            <p>
+                Complete the form with your details and message.
+                Our team can follow up through your preferred contact details.
+            </p>
+
+            <div class="contact-detail">
+                <strong>Phone:</strong>
+                <p>07037219053</p>
+            </div>
+
+            <div class="contact-detail">
+                <strong>Email:</strong>
+                <p>raeondostate@gmail.com</p>
+            </div>
+
+            <div class="contact-detail">
+                <strong>Address:</strong>
+                <p>Igbara Oke, Ifedore LGA, Ondo State.</p>
+            </div>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+
+            <h3>Send Us a Message</h3>
+
+            <div class="form-group">
+                <label for="contactName">Full Name</label>
+                <input type="text" id="contactName" name="name"
+                       placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="contactEmail">Email Address</label>
+                <input type="email" id="contactEmail" name="email"
+                       placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="contactPhone">Phone Number</label>
+                <input type="tel" id="contactPhone" name="phone"
+                       placeholder="Enter your phone number" required>
+            </div>
+
+            <div class="form-group">
+                <label for="contactSubject">Subject</label>
+                <select id="contactSubject" name="subject" required>
+                    <option value="">Select a subject</option>
+                    <option value="Membership">Membership Enquiry</option>
+                    <option value="Agriculture">Agricultural Services</option>
+                    <option value="Savings">Savings Enquiry</option>
+                    <option value="Loans">Loan Enquiry</option>
+                    <option value="Partnership">Partnership</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="contactMessage">Your Message</label>
+                <textarea id="contactMessage" name="message"
+                          rows="6" placeholder="Write your message..."
+                          required></textarea>
+            </div>
+
+            <button type="submit" class="btn primary">
+                Send Message
+            </button>
+
+            <p id="contactMessageStatus" class="form-status" aria-live="polite"></p>
+
+        </form>
+    </div>
+</section>
+
+<!-- MAP -->
+<section class="section map-section">
+    <div class="section-title">
+        <span class="section-tag">FIND OUR OFFICE</span>
+        <h2>Visit RAE Cooperative</h2>
+        <p>Find directions to our office in Igbara Oke, Ondo State.</p>
+    </div>
+
+    <div class="map-container">
+        <iframe
+            src="https://www.google.com/maps?q=Igbara%20Oke%2C%20Ondo%20State%2C%20Nigeria&output=embed"
+            width="100%"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+    <p class="map-note">
+        The map currently points to Igbara Oke generally. Confirm the exact
+        office location before publishing precise directions.
+    </p>
+</section>
+
+<!-- CTA -->
+<section class="contact-cta">
+    <h2>Ready to Become Part of RAE?</h2>
+    <p>Take the next step and join our cooperative community.</p>
+    <a href="membership.html" class="btn primary">Apply for Membership</a>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-content">
+
+        <div>
+            <h3>RAE Cooperative</h3>
+            <p>Connect. Create Value. Earn.</p>
+            <p>Building opportunities through cooperation and agriculture.</p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="membership.html">Membership</a>
+            <a href="executives.html">Executives</a>
+            <a href="news.html">News</a>
+        </div>
+
+        <div>
+            <h3>Contact Us</h3>
+            <p>No. 2, Adepoju Street, opposite NNPC Filling Station,
+            Igbara Oke, Ifedore LGA, Ondo State.</p>
+            <p>07037219053</p>
+            <p>07044482250</p>
+            <p>raeondostate@gmail.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© <span id="year"></span> Rural Agricultural Empire Cooperative. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+</body>
+</html>
